@@ -1,0 +1,272 @@
+index.html
+<html>
+<head>
+<title>PSGR Krishnammal College</title>
+</head>
+
+<frameset rows="18%,72%,10%" border="3">
+
+    <frame src="header.html" name="top">
+
+    <frameset cols="18%,82%">
+        <frame src="menu.html" name="left">
+        <frame src="home.html" name="right">
+    </frameset>
+
+    <frame src="footer.html" name="bottom">
+
+</frameset>
+
+</html>
+
+header.html
+<html>
+<body bgcolor="Purple" text="white">
+
+<center>
+<h1>PSGR KRISHNAMMAL COLLEGE FOR WOMEN</h1>
+<image src ="D:\PSGR\college.png">
+
+</center>
+
+</body>
+</html>
+
+menu.html<html>
+<body bgcolor="#E6E6FA" text="black">
+
+<center>
+<h3>Menu</h3>
+</center>
+
+<ul>
+
+<li><a href="home.html" target="right">Home</a></li><br>
+
+<li><a href="about.html" target="right">About Us</a></li><br>
+
+<li><a href="courses.html" target="right">Courses</a></li><br>
+
+<li><a href="facilities.html" target="right">Facilities</a></li><br>
+
+<li><a href="admission.html" target="right">Admission</a></li><br>
+
+<li><a href="contact.html" target="right">Contact</a></li>
+
+</ul>
+
+</body>
+</html>
+
+home.html
+<html>
+<body bgcolor="Lavender">
+
+<center>
+
+<h2>Welcome to PSGR Krishnammal College</h2>
+
+<img src="D:\PSGR\college1.jpeg" width="400" height="200">
+
+<p>
+<b>PSGR Krishnammal College for Women</b>
+
+
+</p>
+
+<h3>Our Vision</h3>
+
+<p>To empower women through education and knowledge.</p>
+<h3>College Audio</h3>
+
+<audio controls>
+<source src="D:\PSGR\nastelbom-university-school-college-356707.mp3">
+</audio>
+
+<h3>College Video</h3>
+
+<video width="350" height="200" controls>
+<source src="D:\PSGR\video.mp4">
+</video>
+
+</center>
+
+</body>
+</html>
+
+about.html
+<html>
+<body bgcolor="Lavender">
+
+<h2>About Our College</h2>
+
+<p>
+PSGR Krishnammal College for Women
+provides excellent education and
+practical knowledge.
+</p>
+
+<h3>Our Objectives</h3>
+
+<ol>
+<li>Provide quality education</li>
+<li>Develop student skills</li>
+<li>Encourage innovation</li>
+<li>Promote women empowerment</li>
+</ol>
+<image src="D:\PSGR\college2.jpeg">
+
+</body>
+</html>
+
+courses.html
+<html>
+<body bgcolor="Lavender">
+
+<h2>Courses Offered</h2>
+
+<table border="2" cellpadding="10">
+
+<tr>
+<th>S.No</th>
+<th>Course Name</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>B.Sc Computer Science</td>
+<td>3 Years</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>BCA</td>
+<td>3 Years</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>B.Com</td>
+<td>3 Years</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>B.Sc Mathematics</td>
+<td>3 Years</td>
+</tr>
+
+</table>
+
+</body>
+</html>
+
+facilities.html
+<html>
+<body bgcolor="#E6F0FF">
+
+<center>
+<h2>COLLEGE FACILITIES</h2>
+</center>
+
+<h3>1. Library</h3>
+<img src="D:\PSGR\lib.jpeg" width="250" height="150">
+
+<h3>2. Computer Laboratory</h3>
+<img src="D:\PSGR\lab.jpeg" width="250" height="150">
+
+<h3>3. Sports Ground</h3>
+<img src="D:\PSGR\sports.jpeg" width="250" height="150">
+
+<h3>4. Transport Facility</h3>
+<img src="D:\PSGR\transport.jfif" width="250" height="150">
+
+<h3>5. Auditorium</h3>
+<img src="D:\PSGR\auditorium.jpeg" width="250" height="150">
+
+<h2>Student Activities</h2>
+
+<ol>
+<li>Technical Events</li>
+<li>Cultural Programs</li>
+<li>Sports Competition</li>
+<li>Workshops</li>
+</ol>
+
+</body>
+</html>
+
+<html>
+<body bgcolor="Lavender">
+
+<h2>STUDENT ADMISSION FORM</h2>
+
+<form>
+
+Name:
+<input type="text" name="name">
+<br><br>
+
+Email:
+<input type="email" name="email">
+<br><br>
+
+Phone:
+<input type="tel" name="phone">
+<br><br>
+
+Date of Birth:
+<input type="date" name="dob">
+<br><br>
+
+Gender:
+<input type="radio" name="gender">Female
+<input type="radio" name="gender">Other
+<br><br>
+
+Course:
+<select name="course">
+<option>B.Sc Computer Science</option>
+<option>BCA</option>
+<option>B.Com</option>
+<option>B.Sc Mathematics</option>
+</select>
+
+<br><br>
+
+Address:
+<br>
+<textarea rows="4" cols="30"></textarea>
+
+<br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
+
+contact.html<html>
+<body bgcolor="Lavender">
+
+<h2>Contact Us</h2>
+
+<p><b>College:</b> PSGR Krishnammal College for Women</p>
+
+<p><b>Location:</b> Peelamedu, Coimbatore</p>
+
+<p><b>Phone:</b> 0422-4295959</p>
+
+<p><b>Email:</b> info@psgrkcw.ac.in</p>
+
+<h3>College Website</h3>
+
+<a href="https://www.psgrkcw.ac.in">
+Visit Official Website
+</a>
+
+</body>
+</html>
