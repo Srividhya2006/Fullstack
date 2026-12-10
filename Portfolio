@@ -1,0 +1,238 @@
+index.html
+<html>
+<head>
+<title>My Personal Portfolio</title>
+</head>
+
+<frameset rows="20%,80%">
+
+    <frame src="header.html" name="top">
+
+    <frameset cols="25%,75%">
+
+        <frame src="menu.html" name="left">
+
+        <frame src="home.html" name="right">
+
+    </frameset>
+
+</frameset>
+
+</html>
+
+
+header.html
+<html>
+<body bgcolor="beige">
+
+<center>
+<h1>MY PERSONAL PORTFOLIO</h1>
+<h3>Welcome to My Website</h3>
+</center>
+
+</body>
+</html>
+
+
+menu.html
+<html>
+<body bgcolor="Lavender">
+
+<center>
+<h2>My Profile</h2>
+</center>
+
+<ul>
+<li><a href="home.html" target="right">Home</a></li><br>
+
+<li><a href="education.html" target="right">Education</a></li><br>
+
+<li><a href="skills.html" target="right">My Skills</a></li><br>
+
+<li><a href="projects.html" target="right">My Projects</a></li><br>
+
+<li><a href="internship.html" target="right">Internship</a></li><br>
+
+<li><a href="contact.html" target="right">Contact</a></li>
+</ul>
+
+</body>
+</html>
+
+
+home.html
+<html>
+<body bgcolor="Lavender">
+
+<center>
+
+<h1>ABOUT ME</h1>
+
+<img src="D:\profile\photo.jpeg" width="150" height="150">
+
+<h2>Srividhya Gopalakrishnan</h2>
+
+<h3>B.Sc Computer Science Student</h3>
+
+<p>Hello! I am a Computer Science student
+interested in technology, communication and management.</p>
+
+<h3>Career Objective</h3>
+
+<p>To develop my knowledge and skills,
+explore new opportunities and build a successful career.</p>
+
+<h3>Welcome to My Portfolio!</h3>
+
+</center>
+
+</body>
+</html>
+
+
+education.html
+<html>
+<body bgcolor="Lavender">
+
+<center>
+
+<h1>ABOUT ME</h1>
+
+<img src="D:\profile\photo.jpeg" width="150" height="150">
+
+<h2>Srividhya Gopalakrishnan</h2>
+
+<h3>B.Sc Computer Science Student</h3>
+
+<p>Hello! I am a Computer Science student
+interested in technology, communication and management.</p>
+
+<h3>Career Objective</h3>
+
+<p>To develop my knowledge and skills,
+explore new opportunities and build a successful career.</p>
+
+<h3>Welcome to My Portfolio!</h3>
+
+</center>
+
+</body>
+</html>
+
+
+skills.html<html>
+<body bgcolor="Lavender">
+
+<h2>My Skills</h2>
+
+<ul>
+<li>HTML</li>
+<li>Python</li>
+<li>Java</li>
+<li>C</li>
+<li>DBMS</li>
+<li>Communication Skills</li>
+<li>Teamwork</li>
+</ul>
+
+</body>
+</html>
+
+
+project.html
+<html>
+<body bgcolor="Lavender">
+
+<center>
+<h2>My Projects</h2>
+</center>
+
+<h3>1.NGO Management System</h3>
+<p>Designed and developed a database-driven for managing NGO
+operations and records.</p>
+
+<h3>2. NutriSight</h3>
+<p>A smart nutrition support concept that helps
+users understand food portions and nutrition.</p>
+
+<h3>3. Exploring AI tools(Generative tools)</h3>
+<p>Explored various AI-powered tools and their applications
+in productivity and automation.</p>
+
+</body>
+</html>
+
+
+internship.html
+<html>
+<body bgcolor="Lavender">
+
+<center>
+<h2>Internship Experience</h2>
+</center>
+
+<h3>Internship Details</h3>
+
+<p><b>Company Name:</b> Commnet System Consultancy</p>
+
+<p><b>Domain:</b> Web Development</p>
+
+
+<p>Gained practical exposure to software development ande IT consulting
+and also assisted in technical tasks and learned industry standards .</p>
+
+</body>
+</html>
+
+
+contact.html
+<html>
+<head>
+<title>Contact Me</title>
+</head>
+
+<body bgcolor="Lavender">
+
+<center>
+
+<h1>CONTACT ME</h1>
+
+<h3>Srividhya Gopalakrishnan</h3>
+
+<p>B.Sc Computer Science Student</p>
+
+<hr>
+
+<h2>Get In Touch</h2>
+
+<p><b>Email:</b> 24sbcs101@psgrkcw.ac.in</p>
+
+<a href="mailto:yourmail@gmaail.com">
+Send Me an Email
+</a>
+
+<p>
+<b>LinkedIn:</b>
+<a href="https://www.linkedin.com/in/srividhya-gopalakrishnan/" target="_blank">
+My LinkedIn Profile
+</a>
+</p>
+
+<p>
+<b>GitHub:</b>
+<a href="https://github.com/Srividhya2006" target="_blank">
+My GitHub Profile
+</a>
+</p>
+
+<hr>
+
+<h3>Thank You for Visiting My Portfolio!</h3>
+
+</center>
+
+</body>
+</html>
+
+
+
